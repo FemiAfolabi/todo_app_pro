@@ -1,0 +1,6 @@
+{
+  "@@locale": "en",
+  "appTitle": "My Pro Tasks",
+  "noTasksMessage": "No tasks for now. Relax!",
+  "anErrorOccurred": "An error occurred:"
+}

@@ -1,0 +1,6 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Mes Tâches Pro",
+  "noTasksMessage": "Aucune tâche pour le moment. Détends-toi !",
+  "anErrorOccurred": "Une erreur est survenue :"
+}
